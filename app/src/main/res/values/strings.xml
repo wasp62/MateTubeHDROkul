@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MateTube HDR Okul</string>
+    <string name="btn_play_hdr">HDR Oynat</string>
+    <string name="btn_update_ytdlp">yt-dlp</string>
+    <string name="btn_logs">LOG</string>
+    <string name="btn_reload">↻</string>
+    <string name="meb_ssl_on">MEB SSL: Açık</string>
+    <string name="meb_ssl_off">MEB SSL: Kapalı</string>
+    <string name="auto_intercept_on">Oto HDR: Açık</string>
+    <string name="auto_intercept_off">Oto HDR: Kapalı</string>
+</resources>
