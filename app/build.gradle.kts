@@ -11,8 +11,8 @@ android {
         applicationId = "com.matetube.hdr.okul"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0-okul"
+        versionCode = 2
+        versionName = "1.1.0-okul-hdr"
 
         ndk {
             abiFilters += listOf("arm64-v8a")
